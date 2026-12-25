@@ -81,6 +81,9 @@ const host = {
 		return mistake;
 	},
 	lost: () => lost,
+	// Without storage, as in some private windows, the settings last until the page is closed.
+	load() { try { return localStorage.getItem("maverik"); } catch { return null; } },
+	save(settings) { try { localStorage.setItem("maverik", settings); } catch { } },
 	lock(isLocked) { wantsLock = isLocked; tries = 0; follow(); },
 };
 
@@ -157,8 +160,10 @@ document.addEventListener("pointerlockchange", () => {
 });
 
 // By their place on the keyboard, as on the desktop.
-const keys = { Space: 32, Escape: escape, Enter: 13, Tab: 9, Backspace: 8, ArrowLeft: 37, ArrowUp: 38, ArrowRight: 39, ArrowDown: 40, ShiftLeft: 160, ShiftRight: 161 };
-const keyOf = code => keys[code] ?? (/^(Key.|Digit\d)$/.test(code) ? code.charCodeAt(code.length - 1) : 0);
+const keys = { Space: 32, Escape: escape, Enter: 13, Tab: 9, Backspace: 8, ArrowLeft: 37, ArrowUp: 38, ArrowRight: 39, ArrowDown: 40, ShiftLeft: 160, ShiftRight: 161,
+	CapsLock: 20, PageUp: 33, PageDown: 34, End: 35, Home: 36, Insert: 45, Delete: 46, NumpadMultiply: 106, NumpadAdd: 107, NumpadSubtract: 109, NumpadDecimal: 110, NumpadDivide: 111, NumpadEnter: 13,
+	Semicolon: 186, Equal: 187, Comma: 188, Minus: 189, Period: 190, Slash: 191, Backquote: 192, BracketLeft: 219, Backslash: 220, BracketRight: 221, Quote: 222, IntlBackslash: 226 };
+const keyOf = code => keys[code] ?? (/^(Key.|Digit\d)$/.test(code) ? code.charCodeAt(code.length - 1) : /^Numpad\d$/.test(code) ? 96 + +code[6] : 0);
 
 function listen() {
 	const { Key, Button, Pointer, Wheel, Focus, Resize } = app.exports;
