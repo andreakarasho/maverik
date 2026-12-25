@@ -34,7 +34,7 @@ const forget = () => {
 	leaving.length = 0;
 };
 
-let app;
+let app, data;
 const memory = () => app.wasm.memory.buffer;
 
 const host = {
@@ -82,6 +82,8 @@ const host = {
 	},
 	lost: () => lost,
 	// Without storage, as in some private windows, the settings last until the page is closed.
+	data: () => data,
+	say,
 	load() { try { return localStorage.getItem("maverik"); } catch { return null; } },
 	save(settings) { try { localStorage.setItem("maverik", settings); } catch { } },
 	lock(isLocked) { wantsLock = isLocked; tries = 0; follow(); },
@@ -194,6 +196,9 @@ function listen() {
 }
 
 try {
+	const file = await fetch(new URL("data.json", import.meta.url));
+	if (!file.ok) throw new Error(`data.json: ${file.status}`);
+	data = await file.text();
 	app = await instantiate(new URL("maverik.wasm", import.meta.url), { imports: { host }, onStdout: s => console.log(s.trimEnd()), onStderr: s => console.error(s.trimEnd()) });
 	listen();
 	app.exports.Start();
@@ -204,6 +209,6 @@ try {
 		requestAnimationFrame(frame);
 	});
 } catch (e) {
-	say("The game did not start. Update your browser and try again.");
+	if (note.textContent === "Loading…") say("The game did not start. Update your browser and try again.");
 	throw e;
 }

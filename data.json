@@ -1,0 +1,402 @@
+{
+"enemies/colossus": {
+  "name": "COLOSSUS",
+  "boss": "shockwave",
+  "health": 1800,
+  "speed": 2.3,
+  "damage": 35,
+  "points": 2000,
+  "coins": 1000,
+  "stride": 1.9,
+  "size": 2.05,
+  "radius": 0.95,
+  "height": 3.8,
+  "head": [0, 1.76, -0.22],
+  "headRadius": 0.21,
+  "body": [
+    { "use": "body" },
+    { "use": "armour" },
+    { "color": "slate", "at": [0.1, 0.62, 0.24], "turn": [0, 20.1, 0], "mirror": true, "lathe": 6, "rings": [[0.04, -0.2], [0.05, 0.1], [0.05, 0.28], [0.03, 0.28]] },
+    { "color": "amber", "glow": 2.6, "at": [0.1, 0.62, 0.24], "turn": [0, 20.1, 0], "mirror": true, "lathe": 6, "rings": [[0.03, 0.285], [0.03, 0.3]] },
+    { "color": "slate", "at": [0.2, 0.62, 0.24], "turn": [0, 20.1, -6.9], "mirror": true, "lathe": 6, "rings": [[0.04, -0.2], [0.05, 0.1], [0.05, 0.23], [0.03, 0.23]] },
+    { "color": "amber", "glow": 2.6, "at": [0.2, 0.62, 0.24], "turn": [0, 20.1, -6.9], "mirror": true, "lathe": 6, "rings": [[0.03, 0.235], [0.03, 0.25]] },
+    { "color": "slate", "at": [0.3, 0.62, 0.24], "turn": [0, 20.1, -13.8], "mirror": true, "lathe": 6, "rings": [[0.04, -0.2], [0.05, 0.1], [0.05, 0.18], [0.03, 0.18]] },
+    { "color": "amber", "glow": 2.6, "at": [0.3, 0.62, 0.24], "turn": [0, 20.1, -13.8], "mirror": true, "lathe": 6, "rings": [[0.03, 0.185], [0.03, 0.2]] },
+    { "color": "pale", "at": [0.46, 0.75, 0], "turn": [0, 0, -17.2], "mirror": true, "box": [0.36, 0.14, 0.5], "bevel": 0.05, "top": [0.7, 0.8] }
+  ],
+  "leg": [
+    { "use": "leg" }
+  ],
+  "arm": [
+    { "use": "arm" }
+  ]
+}
+,
+"enemies/gunner": {
+  "name": "GUNNER",
+  "boss": "cannon",
+  "health": 1800,
+  "speed": 2.8,
+  "damage": 35,
+  "points": 2000,
+  "coins": 1000,
+  "stride": 1.9,
+  "size": 2.05,
+  "radius": 0.95,
+  "height": 3.8,
+  "head": [0, 1.76, -0.22],
+  "headRadius": 0.21,
+  "body": [
+    { "use": "body" },
+    { "use": "armour" },
+    { "color": "pale", "at": [0.42, 0.85, -0.05], "mirror": true, "box": [0.18, 0.18, 0.42], "bevel": 0.04 },
+    { "color": "graphite", "at": [0.42, 0.85, -0.3], "turn": [0, -90, 0], "mirror": true, "lathe": 8, "rings": [[0.06, -0.1], [0.06, 0.14], [0.08, 0.16], [0.08, 0.24], [0.05, 0.24]] },
+    { "color": "vermilion", "glow": 3, "at": [0.42, 0.85, -0.3], "turn": [0, -90, 0], "mirror": true, "lathe": 8, "rings": [[0.045, 0.2], [0.045, 0.245]] },
+    { "color": "vermilion", "glow": 3, "at": [0.42, 0.96, 0], "mirror": true, "box": [0.03, 0.03, 0.3], "bevel": 0 }
+  ],
+  "leg": [
+    { "use": "leg" }
+  ],
+  "arm": [
+    { "use": "arm" }
+  ]
+}
+,
+"enemies/heavy": {
+  "fromWave": 5,
+  "oneIn": 6,
+  "health": 300,
+  "speed": 1.69,
+  "speedPerWave": 0.13,
+  "topSpeed": 3.38,
+  "damage": 40,
+  "points": 300,
+  "coins": 150,
+  "push": 0.55,
+  "recoil": 0.3,
+  "stride": 1.9,
+  "size": 1.55,
+  "radius": 0.7,
+  "height": 2.9,
+  "head": [0, 1.76, -0.22],
+  "headRadius": 0.21,
+  "body": [
+    { "use": "body" },
+    { "use": "armour" }
+  ],
+  "leg": [
+    { "use": "leg" }
+  ],
+  "arm": [
+    { "use": "arm" }
+  ]
+}
+,
+"enemies/ram": {
+  "name": "RAM",
+  "boss": "charge",
+  "health": 1800,
+  "speed": 2.8,
+  "damage": 35,
+  "points": 2000,
+  "coins": 1000,
+  "stride": 1.9,
+  "size": 2.05,
+  "radius": 0.95,
+  "height": 3.8,
+  "head": [0, 1.76, -0.22],
+  "headRadius": 0.21,
+  "body": [
+    { "use": "body" },
+    { "use": "armour" },
+    { "color": "pale", "at": [0.1519, 0.9967, -0.2618], "turn": [28.6, -63, -20.1], "mirror": true, "box": [0.11, 0.42, 0.11], "bevel": 0.03, "top": [0.15, 0.15] },
+    { "color": "pale", "at": [0.17, 0.42, -0.34], "turn": [-34.4, 5.7, 0], "mirror": true, "box": [0.36, 0.42, 0.07], "bevel": 0.03, "top": [1, 0.8] },
+    { "color": "vermilion", "glow": 2.6, "at": [0.188, 0.5036, -0.3663], "turn": [-34.4, 5.7, 0], "mirror": true, "box": [0.26, 0.03, 0.02], "bevel": 0 }
+  ],
+  "leg": [
+    { "use": "leg" }
+  ],
+  "arm": [
+    { "use": "arm" }
+  ]
+}
+,
+"enemies/walker": {
+  "fromWave": 1,
+  "oneIn": 1,
+  "health": 60,
+  "speed": 2.6,
+  "speedPerWave": 0.2,
+  "topSpeed": 5.2,
+  "damage": 20,
+  "points": 100,
+  "coins": 50,
+  "push": 1,
+  "recoil": 1.2,
+  "stride": 2.6,
+  "size": 1,
+  "radius": 0.45,
+  "height": 1.9,
+  "head": [0, 1.76, -0.22],
+  "headRadius": 0.21,
+  "body": [
+    { "use": "body" }
+  ],
+  "leg": [
+    { "use": "leg" }
+  ],
+  "arm": [
+    { "use": "arm" }
+  ]
+}
+,
+"perks/ammo": {
+  "effect": "ammo",
+  "amount": 2,
+  "every": 8,
+  "mostLying": 5,
+  "color": "amber",
+  "shape": [
+    { "color": "slate", "at": [0, 0.5, 0], "box": [0.42, 0.26, 0.28], "bevel": 0.04 },
+    { "color": "graphite", "at": [0, 0.56, 0], "box": [0.45, 0.05, 0.31], "bevel": 0.015 },
+    { "color": "amber", "glow": 1.9, "at": [-0.12, 0.62, 0], "repeat": 4, "step": [0.08, 0, 0], "lathe": 6, "rings": [[0.026, 0], [0.026, 0.08], [0, 0.15]] }
+  ]
+}
+,
+"perks/explosive": {
+  "effect": "explosive",
+  "amount": 3,
+  "price": 900,
+  "name": "EXPLOSIVE AMMO",
+  "note": "AREA DAMAGE"
+}
+,
+"perks/health": {
+  "effect": "health",
+  "amount": 50,
+  "every": 18,
+  "mostLying": 2,
+  "color": "vermilion",
+  "shape": [
+    { "color": "bone", "at": [0, 0.5, 0], "box": [0.4, 0.4, 0.2], "bevel": 0.05 },
+    { "color": "vermilion", "glow": 1.8, "at": [0, 0.5, 0], "box": [0.26, 0.08, 0.22], "bevel": 0 },
+    { "color": "vermilion", "glow": 1.8, "at": [0, 0.5, 0], "box": [0.08, 0.26, 0.22], "bevel": 0 }
+  ]
+}
+,
+"perks/immunity": {
+  "effect": "immunity",
+  "amount": 10,
+  "price": 1500,
+  "name": "IMMUNITY"
+}
+,
+"perks/piercing": {
+  "effect": "piercing",
+  "amount": 3,
+  "price": 500,
+  "name": "PIERCING AMMO",
+  "note": "GOES THROUGH ENEMIES"
+}
+,
+"perks/shield": {
+  "effect": "shield",
+  "amount": 50,
+  "every": 24,
+  "mostLying": 2,
+  "color": "#3FA8FF",
+  "shape": [
+    { "color": "slate", "at": [0, 0.5, 0], "turn": [0, 90, 0], "lathe": 6, "rings": [[0.24, -0.05], [0.27, 0], [0.24, 0.05]] },
+    { "color": "#3FA8FF", "glow": 1.8, "at": [0, 0.5, 0], "turn": [0, 90, 0], "lathe": 6, "rings": [[0.15, -0.08], [0.17, 0], [0.15, 0.08]] }
+  ]
+}
+,
+"perks/turret": {
+  "effect": "turret",
+  "amount": 60,
+  "price": 1200,
+  "name": "TURRET",
+  "damage": 15,
+  "interval": 0.2,
+  "range": 14,
+  "stand": [
+    { "color": "slate", "at": [0, 0.4, 0.28], "turn": [0, 35.5, 0], "box": [0.09, 0.95, 0.09], "top": [0.7, 0.7] },
+    { "color": "graphite", "at": [0, 0.04, 0.55], "box": [0.2, 0.08, 0.2], "bevel": 0.03 },
+    { "color": "slate", "at": [0.2425, 0.4, -0.14], "turn": [120, 35.5, 0], "box": [0.09, 0.95, 0.09], "top": [0.7, 0.7] },
+    { "color": "graphite", "at": [0.4763, 0.04, -0.275], "turn": [120, 0, 0], "box": [0.2, 0.08, 0.2], "bevel": 0.03 },
+    { "color": "slate", "at": [-0.2425, 0.4, -0.14], "turn": [240, 35.5, 0], "box": [0.09, 0.95, 0.09], "top": [0.7, 0.7] },
+    { "color": "graphite", "at": [-0.4763, 0.04, -0.275], "turn": [240, 0, 0], "box": [0.2, 0.08, 0.2], "bevel": 0.03 },
+    { "color": "graphite", "lathe": 8, "rings": [[0.09, 0.55], [0.13, 0.8], [0.13, 0.95], [0.07, 1.02]] }
+  ],
+  "gun": [
+    { "color": "bone", "at": [0, 0, 0.04], "box": [0.3, 0.26, 0.42], "bevel": 0.05, "top": [0.8, 0.85] },
+    { "color": "slate", "at": [0, 0.15, 0.08], "box": [0.14, 0.08, 0.26] },
+    { "color": "graphite", "at": [0.19, -0.02, -0.16], "turn": [0, -90, 0], "mirror": true, "lathe": 8, "rings": [[0.05, -0.2], [0.05, 0.05], [0.03, 0.08], [0.03, 0.36], [0.045, 0.37], [0.045, 0.43]] },
+    { "color": "mint", "glow": 2, "at": [0.13, 0.06, 0.06], "mirror": true, "box": [0.03, 0.03, 0.24], "bevel": 0 },
+    { "color": "ice", "glow": 3, "at": [0, 0.02, -0.18], "turn": [0, -90, 0], "lathe": 8, "rings": [[0.05, -0.02], [0.05, 0.02], [0.02, 0.03]] }
+  ]
+}
+,
+"shapes/arm": [
+  { "color": "coal", "lathe": 6, "rings": [[0.03, -0.07], [0.07, -0.04], [0.07, 0.04], [0.03, 0.07]] },
+  { "color": "graphite", "at": [0, -0.2, 0], "box": [0.11, 0.3, 0.12], "bevel": 0.03, "top": [1.2, 1.2] },
+  { "color": "coal", "at": [0, -0.37, 0], "turn": [0, 0, 90], "lathe": 6, "rings": [[0.05, -0.065], [0.05, 0.065]] },
+  { "color": "slate", "at": [0, -0.53, -0.02], "turn": [0, 6.9, 0], "box": [0.13, 0.28, 0.14], "bevel": 0.035, "top": [0.8, 0.8] },
+  { "color": "pale", "at": [0, -0.82, -0.05], "turn": [180, 5.7, 180], "box": [0.035, 0.42, 0.11], "bevel": 0.012, "top": [0.3, 0.12] },
+  { "color": "pale", "at": [0.045, -0.72, 0.02], "turn": [180, 5.7, 180], "box": [0.025, 0.2, 0.05], "bevel": 0.01, "top": [0.3, 0.2] }
+]
+,
+"shapes/armour": [
+  { "color": "slate", "at": [0.4, 0.67, 0.02], "turn": [0, 0, -25.8], "mirror": true, "box": [0.34, 0.18, 0.42], "bevel": 0.06, "top": [0.6, 0.7] },
+  { "color": "graphite", "at": [0.4966, 0.801, 0.02], "turn": [0, 0, -25.8], "mirror": true, "box": [0.09, 0.2, 0.09], "top": [0.2, 0.2] },
+  { "color": "graphite", "at": [0.11, 0.95, 0.02], "turn": [0, 28.6, -28.6], "mirror": true, "box": [0.05, 0.26, 0.06], "bevel": 0.015, "top": [0.2, 0.2] },
+  { "color": "vermilion", "glow": 2.2, "at": [0.44, 0.65, -0.2], "turn": [0, 0, -25.8], "mirror": true, "box": [0.2, 0.025, 0.02], "bevel": 0 },
+  { "color": "slate", "at": [0, 0.3, -0.17], "turn": [0, -11.5, 0], "box": [0.26, 0.16, 0.08], "bevel": 0.03, "top": [1.3, 1] }
+]
+,
+"shapes/body": [
+  { "color": "graphite", "scale": [1, 1, 0.68], "lathe": 8, "rings": [[0.1, -0.1], [0.2, -0.04], [0.2, 0.06], [0.13, 0.12]] },
+  { "color": "coal", "scale": [1, 1, 0.68], "lathe": 8, "rings": [[0.11, 0.08], [0.13, 0.16], [0.11, 0.24]] },
+  { "color": "graphite", "scale": [1, 1, 0.68], "lathe": 8, "rings": [[0.13, 0.2], [0.3, 0.42], [0.33, 0.56], [0.25, 0.66], [0.09, 0.7]] },
+  { "color": "slate", "at": [0.13, 0.5, -0.2], "turn": [-20.1, 10.3, 0], "mirror": true, "box": [0.22, 0.24, 0.06], "bevel": 0.025, "top": [1.1, 1] },
+  { "color": "graphite", "at": [0.35, 0.59, 0], "turn": [0, 0, -17.2], "mirror": true, "box": [0.22, 0.16, 0.28], "bevel": 0.05, "top": [0.7, 0.8] },
+  { "color": "slate", "at": [0.08, 0.02, -0.14], "turn": [-11.5, 0, 0], "mirror": true, "box": [0.12, 0.16, 0.05], "top": [1.3, 1] },
+  { "color": "slate", "at": [0, 0.24, 0.17], "turn": [0, 28.6, 0], "repeat": 4, "step": [0, 0.13, 0.04], "box": [0.05, 0.05, 0.16], "bevel": 0.015 },
+  { "color": "coal", "at": [0, 0.7, 0], "lathe": 6, "rings": [[0.07, -0.02], [0.055, 0.08]] },
+  { "color": "graphite", "at": [0, 0.86, -0.03], "turn": [0, -6.9, 0], "box": [0.21, 0.2, 0.28], "bevel": 0.05, "top": [0.72, 0.8] },
+  { "color": "slate", "at": [0, 0.912, -0.0161], "turn": [0, -6.9, 0], "box": [0.05, 0.14, 0.3], "top": [0.4, 0.6] },
+  { "color": "coal", "at": [0, 0.8234, -0.1666], "turn": [0, -6.9, 0], "box": [0.17, 0.05, 0.03], "bevel": 0.01 },
+  { "color": "slate", "at": [0, 0.7563, -0.1384], "turn": [0, -6.9, 0], "box": [0.11, 0.06, 0.08] },
+  { "color": "vermilion", "glow": 3, "at": [0.055, 0.845, -0.185], "turn": [-20.1, 0, -12.6], "mirror": true, "box": [0.1, 0.022, 0.02], "bevel": 0.004 },
+  { "color": "vermilion", "glow": 2.4, "at": [0, 0.5, -0.235], "turn": [0, -90, 0], "lathe": 6, "rings": [[0.055, -0.02], [0.055, 0.02], [0.02, 0.03]] }
+]
+,
+"shapes/grip": [
+  { "color": "slate", "at": [0, -0.13, 0.09], "turn": [0, -17.2, 0], "box": [0.06, 0.19, 0.09] },
+  { "color": "slate", "at": [0, -0.045, -0.36], "turn": [0, -90, 0], "lathe": 10, "rings": [[0.03, -0.12], [0.045, -0.1], [0.045, 0.06], [0.06, 0.1], [0.06, 0.13], [0.04, 0.13]] },
+  { "color": "slate", "at": [0, 0.142, -0.03], "box": [0.05, 0.03, 0.14], "bevel": 0.006 },
+  { "color": "graphite", "at": [0.043, 0.2, -0.03], "mirror": true, "box": [0.008, 0.075, 0.035], "bevel": 0.002 },
+  { "color": "graphite", "at": [0.036, 0.241, -0.03], "turn": [0, 0, -40.1], "mirror": true, "box": [0.024, 0.008, 0.035], "bevel": 0.002 },
+  { "color": "graphite", "at": [0, 0.249, -0.03], "box": [0.06, 0.008, 0.035], "bevel": 0.002 },
+  { "color": "graphite", "at": [0, 0.16, -0.03], "box": [0.09, 0.008, 0.035], "bevel": 0.002 },
+  { "color": "vermilion", "glow": 4, "at": [0, 0.2, -0.03], "turn": [0, 90, 0], "lathe": 10, "rings": [[0.0026, 0], [0.0026, 0.0001]] }
+]
+,
+"shapes/leg": [
+  { "color": "coal", "turn": [0, 0, 90], "lathe": 6, "rings": [[0.075, -0.07], [0.075, 0.07]] },
+  { "color": "graphite", "at": [0, -0.23, -0.05], "turn": [0, 12.6, 0], "box": [0.15, 0.42, 0.19], "bevel": 0.04, "top": [1.15, 1.2] },
+  { "color": "slate", "at": [0, -0.24, -0.155], "turn": [0, 12.6, 0], "box": [0.1, 0.26, 0.04], "bevel": 0.015 },
+  { "color": "coal", "at": [0, -0.46, -0.09], "turn": [0, 0, 90], "lathe": 6, "rings": [[0.065, -0.08], [0.065, 0.08]] },
+  { "color": "slate", "at": [0, -0.46, -0.16], "box": [0.12, 0.14, 0.06], "bevel": 0.025 },
+  { "color": "graphite", "at": [0, -0.67, -0.02], "turn": [0, -17.2, 0], "box": [0.1, 0.42, 0.13], "bevel": 0.03, "top": [1.25, 1.35] },
+  { "color": "slate", "at": [0, -0.9, -0.03], "box": [0.14, 0.1, 0.3], "bevel": 0.03, "top": [0.75, 0.6] },
+  { "color": "graphite", "at": [0.045, -0.915, -0.21], "turn": [-8.6, 0, 0], "mirror": true, "box": [0.05, 0.07, 0.12], "bevel": 0.015, "top": [0.6, 0.5] }
+]
+,
+"weapons/railgun": {
+  "name": "RAILGUN",
+  "price": 3000,
+  "damage": 190,
+  "pellets": 1,
+  "interval": 1,
+  "spread": 0,
+  "magazine": 5,
+  "most": 30,
+  "reload": 2.3,
+  "zoom": 2.8,
+  "kick": 4,
+  "pierces": true,
+  "shape": [
+    { "use": "grip" },
+    { "color": "bone", "at": [0, 0.045, 0.03], "box": [0.11, 0.16, 0.5], "bevel": 0.035, "top": [0.6, 0.9] },
+    { "color": "graphite", "at": [0, 0.03, -0.3], "box": [0.05, 0.05, 0.5], "bevel": 0.01 },
+    { "color": "slate", "at": [0.04, 0.055, -0.5], "mirror": true, "box": [0.026, 0.09, 0.58], "bevel": 0.008 },
+    { "color": "bone", "at": [0.045, 0.055, -0.28], "mirror": true, "repeat": 6, "step": [0, 0, -0.09], "box": [0.036, 0.105, 0.03], "bevel": 0.008 },
+    { "color": "#C58CFF", "glow": 2.4, "at": [0.058, 0.05, 0.04], "mirror": true, "box": [0.006, 0.03, 0.3], "bevel": 0 },
+    { "color": "#C58CFF", "glow": 3, "at": [0, 0.07, -0.5], "box": [0.02, 0.02, 0.54], "bevel": 0 }
+  ]
+}
+,
+"weapons/rifle": {
+  "name": "RIFLE",
+  "price": 0,
+  "damage": 20,
+  "pellets": 1,
+  "interval": 0.125,
+  "spread": 0.004,
+  "magazine": 30,
+  "most": 210,
+  "reload": 1.5,
+  "zoom": 1.6,
+  "kick": 1,
+  "shape": [
+    { "use": "grip" },
+    { "color": "bone", "at": [0, 0.05, -0.02], "box": [0.1, 0.13, 0.5], "bevel": 0.025, "top": [0.75, 0.94] },
+    { "color": "graphite", "at": [0, -0.03, -0.08], "box": [0.075, 0.09, 0.4] },
+    { "color": "bone", "at": [0, 0.05, -0.42], "box": [0.082, 0.1, 0.3], "top": [0.8, 1] },
+    { "color": "graphite", "at": [0, 0.055, -0.31], "repeat": 5, "step": [0, 0, -0.05], "box": [0.096, 0.075, 0.018], "bevel": 0.004 },
+    { "color": "graphite", "at": [0, 0.055, -0.66], "turn": [0, -90, 0], "lathe": 8, "rings": [[0.028, -0.12], [0.028, 0.08], [0.0392, 0.09], [0.0392, 0.13], [0.0224, 0.13]] },
+    { "color": "slate", "at": [0, 0.128, -0.05], "box": [0.035, 0.02, 0.42], "bevel": 0.006 },
+    { "color": "graphite", "at": [0, -0.13, -0.12], "turn": [0, 8.6, 0], "box": [0.05, 0.2, 0.09], "bevel": 0.015 },
+    { "color": "pale", "at": [0.05, 0.06, 0.06], "mirror": true, "box": [0.016, 0.07, 0.24], "bevel": 0.006 },
+    { "color": "slate", "at": [0.052, 0.035, -0.17], "mirror": true, "box": [0.016, 0.05, 0.12], "bevel": 0.006 },
+    { "color": "ice", "glow": 2, "at": [0.043, 0.092, -0.42], "mirror": true, "box": [0.008, 0.01, 0.24], "bevel": 0 },
+    { "color": "ice", "glow": 2, "at": [0.06, 0.06, 0.06], "mirror": true, "box": [0.004, 0.012, 0.16], "bevel": 0 }
+  ]
+}
+,
+"weapons/shotgun": {
+  "name": "SHOTGUN",
+  "price": 1000,
+  "damage": 15,
+  "pellets": 9,
+  "interval": 0.75,
+  "spread": 0.075,
+  "magazine": 7,
+  "most": 42,
+  "reload": 2.1,
+  "zoom": 1.3,
+  "kick": 3.2,
+  "shape": [
+    { "use": "grip" },
+    { "color": "slate", "at": [0, 0.05, 0], "box": [0.12, 0.15, 0.46], "bevel": 0.03, "top": [0.7, 0.92] },
+    { "color": "graphite", "at": [0, -0.02, 0.02], "box": [0.09, 0.1, 0.36] },
+    { "color": "graphite", "at": [0.034, 0.065, -0.66], "turn": [0, -90, 0], "mirror": true, "lathe": 8, "rings": [[0.03, -0.12], [0.03, 0.08], [0.042, 0.09], [0.042, 0.13], [0.024, 0.13]] },
+    { "color": "graphite", "at": [0.034, 0.065, -0.4], "turn": [0, -90, 0], "mirror": true, "lathe": 8, "rings": [[0.03, -0.2], [0.03, 0.16]] },
+    { "color": "bone", "at": [0, 0.02, -0.36], "box": [0.13, 0.09, 0.22], "bevel": 0.025 },
+    { "color": "slate", "at": [0, 0.02, -0.29], "repeat": 4, "step": [0, 0, -0.045], "box": [0.138, 0.07, 0.014], "bevel": 0.004 },
+    { "color": "amber", "glow": 1.6, "at": [0.062, 0.05, 0.12], "mirror": true, "repeat": 4, "step": [0, 0, -0.05], "box": [0.01, 0.06, 0.022], "bevel": 0 }
+  ]
+}
+,
+"weapons/smg": {
+  "name": "SMG",
+  "price": 1750,
+  "damage": 18,
+  "pellets": 1,
+  "interval": 0.07,
+  "spread": 0.022,
+  "magazine": 60,
+  "most": 360,
+  "reload": 2.6,
+  "zoom": 1.5,
+  "kick": 0.8,
+  "shape": [
+    { "use": "grip" },
+    { "color": "graphite", "at": [0, 0.045, 0], "box": [0.12, 0.15, 0.54], "top": [0.85, 0.95] },
+    { "color": "bone", "at": [0, 0.05, 0.1], "box": [0.128, 0.1, 0.22] },
+    { "color": "slate", "at": [0.036, 0.055, -0.5], "turn": [0, -90, 0], "lathe": 6, "rings": [[0.014, -0.26], [0.014, 0.29]] },
+    { "color": "slate", "at": [0.018, 0.0862, -0.5], "turn": [0, -90, 0], "lathe": 6, "rings": [[0.014, -0.26], [0.014, 0.29]] },
+    { "color": "slate", "at": [-0.018, 0.0862, -0.5], "turn": [0, -90, 0], "lathe": 6, "rings": [[0.014, -0.26], [0.014, 0.29]] },
+    { "color": "slate", "at": [-0.036, 0.055, -0.5], "turn": [0, -90, 0], "lathe": 6, "rings": [[0.014, -0.26], [0.014, 0.29]] },
+    { "color": "slate", "at": [-0.018, 0.0238, -0.5], "turn": [0, -90, 0], "lathe": 6, "rings": [[0.014, -0.26], [0.014, 0.29]] },
+    { "color": "slate", "at": [0.018, 0.0238, -0.5], "turn": [0, -90, 0], "lathe": 6, "rings": [[0.014, -0.26], [0.014, 0.29]] },
+    { "color": "graphite", "at": [0, 0.055, -0.36], "turn": [0, -90, 0], "lathe": 10, "rings": [[0.058, -0.015], [0.058, 0.015]] },
+    { "color": "graphite", "at": [0, 0.055, -0.56], "turn": [0, -90, 0], "lathe": 10, "rings": [[0.058, -0.015], [0.058, 0.015]] },
+    { "color": "graphite", "at": [0, 0.055, -0.72], "turn": [0, -90, 0], "lathe": 10, "rings": [[0.058, -0.015], [0.058, 0.015]] },
+    { "color": "slate", "at": [-0.11, -0.03, -0.08], "turn": [0, 0, 90], "lathe": 10, "rings": [[0.03, -0.07], [0.1, -0.06], [0.1, 0.06], [0.03, 0.07]] },
+    { "color": "mint", "glow": 1.8, "at": [-0.185, -0.03, -0.08], "turn": [0, 0, 90], "lathe": 10, "rings": [[0.05, 0], [0.05, 0.012]] },
+    { "color": "mint", "glow": 1.8, "at": [0.066, 0.05, 0.1], "mirror": true, "box": [0.004, 0.02, 0.16], "bevel": 0 }
+  ]
+}
+}
