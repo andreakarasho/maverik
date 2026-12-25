@@ -135,28 +135,31 @@ function submit(at, count) {
 	forget();
 }
 
-// The mouse. The browser takes it back with Escape and does not tell of the key, and gives it again only a second after that.
-let wantsLock = false, tries = 0;
+// The mouse. The browser takes it back with Escape, mostly without telling of the key. It gives it again only a second after that, and only for a click
+// or another key: until then the game goes on with the mouse as it is, and asks again with each of them.
+let wantsLock = false, isAsking = false, tries = 0, lostAt = -Infinity;
 const escape = 27;
 const hasLock = () => document.pointerLockElement === canvas;
 async function follow() {
-	if (!wantsLock) {
-		if (hasLock()) document.exitPointerLock();
-		return;
-	}
-	if (hasLock()) return;
+	canvas.style.cursor = wantsLock ? "none" : "";
+	if (!wantsLock && hasLock()) document.exitPointerLock();
+	if (!wantsLock || hasLock() || isAsking) return;
+	isAsking = true;
 	try {
 		// As the desktop version, without the acceleration of the system where the browser can.
 		await canvas.requestPointerLock({ unadjustedMovement: true }).catch(e => { if (e.name !== "NotSupportedError") throw e; return canvas.requestPointerLock(); });
 	} catch {
 		if (++tries < 8) setTimeout(follow, 250);
-		else press(escape);
 	}
+	isAsking = false;
 }
+const askAgain = () => { tries = 0; if (wantsLock && !hasLock()) follow(); };
 const press = key => { app.exports.Key(key, true); app.exports.Key(key, false); };
 document.addEventListener("pointerlockchange", () => {
-	if (hasLock()) tries = 0;
-	if (hasLock() !== wantsLock) wantsLock ? press(escape) : document.exitPointerLock();
+	if (hasLock() === wantsLock) return;
+	if (!wantsLock) return document.exitPointerLock();
+	lostAt = performance.now();
+	press(escape);
 });
 
 // By their place on the keyboard, as on the desktop.
@@ -171,12 +174,14 @@ function listen() {
 		const key = keyOf(e.code);
 		if (!key || e.ctrlKey || e.metaKey || e.altKey) return;
 		e.preventDefault();
-		if (!e.repeat) Key(key, e.type === "keydown");
+		if (e.repeat || key === escape && performance.now() - lostAt < 300) return; // the same Escape once more
+		if (key !== escape) askAgain();
+		Key(key, true);
 	};
 	addEventListener("keydown", onKey);
 	addEventListener("keyup", e => { const key = keyOf(e.code); if (key) Key(key, false); });
 	const buttons = [1, 2, 3, 4, 5];
-	canvas.addEventListener("mousedown", e => { e.preventDefault(); canvas.focus(); Focus(true); Button(buttons[e.button], true); });
+	canvas.addEventListener("mousedown", e => { e.preventDefault(); canvas.focus(); Focus(true); Button(buttons[e.button], true); askAgain(); });
 	addEventListener("mouseup", e => Button(buttons[e.button], false));
 	addEventListener("mousemove", e => Pointer(e.clientX, e.clientY, e.movementX, e.movementY));
 	canvas.addEventListener("wheel", e => { e.preventDefault(); Wheel(-Math.sign(e.deltaY)); }, { passive: false });
