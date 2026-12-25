@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maverik</title>
+<meta name="description" content="Sparatutto sci-fi a ondate, nel browser.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M2 13V3l6 6 6-6v10h-3V9l-3 3-3-3v4z' fill='%23ff9a2e'/></svg>">
+<style>
+html, body { margin: 0; height: 100%; overflow: hidden; background: #12181b; }
+canvas { display: block; width: 100vw; height: 100vh; outline: none; }
+#note { position: fixed; inset: 0; display: grid; place-content: center; padding: 2rem; text-align: center; font: 1.1rem/1.5 system-ui, sans-serif; color: #dfe8e6; }
+#note[hidden] { display: none; }
+</style>
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="Maverik"></canvas>
+<div id="note" role="status">Loading…</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
